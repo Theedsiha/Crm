@@ -1,0 +1,47 @@
+# BrightPath Institute CRM Portal
+
+A web-based Customer Relationship Management (CRM) portal developed for managing the daily operations of a training institute.
+
+The system provides a centralized dashboard to manage students, courses, trainers, batches, fees, attendance, and reports.
+
+## 🚀 Features
+
+- 🔐 Admin Login
+- 📊 Dashboard
+- 👨‍🎓 Student Management
+- 📚 Course Management
+- 👨‍🏫 Trainer Management
+- 🗓️ Batch Management
+- 💰 Fee Management
+- 📅 Attendance Management
+- 📈 Reports
+- 🔔 Notifications
+- 🔍 Search Functionality
+- 👤 Profile Management
+- ⚙️ Settings
+- 🌙 Dark Mode
+- 📱 Responsive Design
+- 💾 Local Storage Support
+- ☁️ Supabase Backend Integration
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Supabase
+- Chart.js
+- Font Awesome
+- LocalStorage
+
+## 📂 Project Structure
+
+```text
+BrightPath-CRM/
+│
+├── index.html
+├── style.css
+├── script.js
+├── supabase-setup.sql
+├── README.md
+└── banner.jpg
